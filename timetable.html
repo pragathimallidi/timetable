@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weekly Schedule</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        text-align: center;
+    }
+
+    h1{
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .container{
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 120px repeat(5, 1fr);
+        gap: 10px;
+    }
+
+    .time{
+        background: #c8e6f5;
+        padding: 10px;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .day{
+        background: #d8b4e2;
+        padding: 10px;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .box{
+        height: 35px;
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .pink{ background: #f3d6f5; }
+    .green{ background: #d6f5d6; }
+    .yellow{ background: #f5f7c6; }
+    .blue{ background: #d6e9ff; }
+
+    .note{
+        margin-top: 20px;
+        background: #c8e6f5;
+        padding: 15px;
+        width: 90%;
+        border-radius: 10px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: left;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>Weekly Schedule</h1>
+
+<div class="container">
+
+    <!-- Header Row -->
+    <div></div>
+    <div class="day">Monday</div>
+    <div class="day">Tuesday</div>
+    <div class="day">Wednesday</div>
+    <div class="day">Thursday</div>
+    <div class="day">Friday</div>
+
+    <!-- Time + Daily Subjects Rows -->
+
+    <div class="time">08:00</div>
+        <div class="box pink">Maths</div>
+        <div class="box green">English</div>
+        <div class="box pink">Science</div>
+        <div class="box yellow">Maths</div>
+        <div class="box pink">English</div>
+
+    <div class="time">09:00</div>
+        <div class="box pink">EVS</div>
+        <div class="box green">Maths</div>
+        <div class="box pink">Drawing</div>
+        <div class="box yellow">Science</div>
+        <div class="box pink">GK</div>
+
+    <div class="time">10:00</div>
+        <div class="box green">English</div>
+        <div class="box green">EVS</div>
+        <div class="box pink">Maths</div>
+        <div class="box yellow">English</div>
+        <div class="box pink">Maths</div>
+
+    <div class="time">11:00</div>
+        <div class="box yellow">PT</div>
+        <div class="box yellow">PT</div>
+        <div class="box yellow">PT</div>
+        <div class="box yellow">PT</div>
+        <div class="box yellow">PT</div>
+
+    <div class="time">12:00</div>
+        <div class="box blue">Lunch Break</div>
+        <div class="box blue">Lunch Break</div>
+        <div class="box blue">Lunch Break</div>
+        <div class="box blue">Lunch Break</div>
+        <div class="box blue">Lunch Break</div>
+
+    <div class="time">13:00</div>
+        <div class="box pink">Science</div>
+        <div class="box green">Hindi</div>
+        <div class="box pink">EVS</div>
+        <div class="box yellow">Drawing</div>
+        <div class="box pink">Computer</div>
+
+    <div class="time">14:00</div>
+        <div class="box pink">Computer</div>
+        <div class="box green">Science</div>
+        <div class="box pink">English</div>
+        <div class="box yellow">Maths</div>
+        <div class="box pink">EVS</div>
+
+    <div class="time">15:00</div>
+        <div class="box green">Hindi</div>
+        <div class="box green">Computer</div>
+        <div class="box pink">GK</div>
+        <div class="box yellow">EVS</div>
+        <div class="box pink">Drawing</div>
+
+    <div class="time">16:00</div>
+        <div class="box yellow">Weekly Test</div>
+        <div class="box green">Reading</div>
+        <div class="box pink">Activity</div>
+        <div class="box yellow">Revision</div>
+        <div class="box pink">Exams</div>
+
+</div>
+
+<div class="note">Note: This is a sample primary class timetable with subjects filled in.</div>
+
+</body>
+</html>
